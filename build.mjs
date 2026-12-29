@@ -15,7 +15,27 @@ const cats = [
   pics: readdirSync(`images/${slug}`).filter(f => /\.(jpe?g|png|webp)$/i.test(f)).sort().map(f => `images/${slug}/${f}`) }));
 
 const arrow = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>';
-const logo = '<a class="logo" href="index.html" aria-label="MM Fashions home"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 26V3l9 13 9-13v23M20 3l9 13 9-13v23"/></svg><span>MM Fashions</span></a>';
+const logo = '<a class="logo" href="index.html" aria-label="MM Fashions home"><svg viewBox="0 0 40 28" aria-hidden="true"><path d="M2 26V3l9 13 9-13v23M20 3l9 13 9-13v23"/></svg><span>Fashions</span></a>';
+
+const phones = ['9764973377', '9545973377'];
+const insta = 'https://www.instagram.com/jewellerymmfashions4u9/';
+const tel = n => `<a href="tel:+91${n}">+91 ${n.slice(0, 5)} ${n.slice(5)}</a>`;
+
+const enquire = `<section class="enquire" id="enquire">
+<div class="pitch"><h2>tell us what you're looking for.</h2>
+<p>share the piece or the occasion, and we'll help you find it.</p>
+<ul>
+<li><span>call us</span>${phones.map(tel).join('')}</li>
+<li><span>instagram</span><a href="${insta}" target="_blank" rel="noopener">@jewellerymmfashions4u9</a></li>
+</ul></div>
+<form id="ask" data-phone="91${phones[0]}">
+<label for="name">your name</label><input id="name" name="name" autocomplete="name" maxlength="60" required>
+<label for="want">what are you looking for?</label><select id="want" name="want">${cats.map(c => `<option>${c.name}</option>`).join('')}<option>Something else</option></select>
+<label for="note">your requirement</label><textarea id="note" name="note" rows="3" maxlength="500" placeholder="style, occasion, quantity"></textarea>
+<button class="btn wa" type="submit">send on WhatsApp</button>
+<small>opens WhatsApp with your message typed. you press send.</small>
+</form>
+</section>`;
 
 const page = (title, desc, cls, body) => `<!doctype html>
 <html lang="en">
@@ -27,15 +47,16 @@ const page = (title, desc, cls, body) => `<!doctype html>
 <meta name="theme-color" content="#006994">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Geist:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body class="${cls}">
 <header class="nav">${logo}
-<nav aria-label="Main"><a href="index.html#categories">categories</a><a href="index.html#looks">looks</a></nav>
+<nav aria-label="Main"><a href="index.html#categories">categories</a><a href="index.html#looks">looks</a><a href="index.html#enquire">enquire</a></nav>
 <a class="btn light" href="index.html#categories">view collection</a></header>
 ${body}
 <footer><div class="foot">${logo}<ul>${cats.map(c => `<li><a href="${c.slug}.html">${c.name.toLowerCase()}</a></li>`).join('')}</ul></div>
+<div class="reach">${phones.map(tel).join('')}<a href="https://wa.me/91${phones[0]}" target="_blank" rel="noopener">WhatsApp</a><a href="${insta}" target="_blank" rel="noopener">Instagram</a></div>
 <p>© ${new Date().getFullYear()} MM Fashions. Sample photos shown in this draft.</p></footer>
 </body>
 </html>
@@ -60,11 +81,13 @@ writeFileSync('index.html', page('MM Fashions | Jewellery and hair accessories',
 <div class="head"><h2>shop by category.</h2><p>pick a category to see every piece in it.</p></div>
 <div class="grid">${cats.map(card).join('\n')}</div>
 </section>
+${enquire}
 <section class="looks" id="looks">
 <h2>worn well, worn together.</h2>
 <div>${looks.map(([src, slug, line, cta]) => `<a href="${slug}.html"><img src="${src}" alt="" loading="lazy"><h3>${line}</h3><span class="link">${cta} ${arrow}</span></a>`).join('\n')}</div>
 </section>
-</main>`));
+</main>
+<script src="enquire.js"></script>`));
 
 for (const c of cats) writeFileSync(`${c.slug}.html`, page(`${c.name} | MM Fashions`, `${c.name} from MM Fashions: ${c.line}`, 'cat', `<main>
 <section class="title"><h1>${c.name.toLowerCase()}.</h1><p>${c.line}</p></section>
