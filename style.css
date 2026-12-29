@@ -118,4 +118,5 @@ form{justify-self:stretch;max-width:none}
 dialog .prev,dialog .next{top:auto;bottom:12px}
 }
 @media(max-width:360px){.card b{font-size:14px}.card span{gap:4px;padding-inline:4px}.card svg{width:16px}}
+@media(max-width:319px){.nav .btn{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
