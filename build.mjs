@@ -52,7 +52,7 @@ const page = (title, desc, cls, body) => `<!doctype html>
 </head>
 <body class="${cls}">
 <header class="nav">${logo}
-<nav aria-label="Main"><a href="index.html#categories">categories</a><a href="index.html#looks">looks</a><a href="index.html#enquire">enquire</a></nav>
+<nav aria-label="Main"><a class="home-link" href="index.html">home</a><a href="index.html#categories">categories</a><a href="index.html#looks">looks</a><a href="index.html#enquire">enquire</a></nav>
 <a class="btn light" href="index.html#categories">view collection</a></header>
 ${body}
 <footer><div class="foot">${logo}<ul>${cats.map(c => `<li><a href="${c.slug}.html">${c.name.toLowerCase()}</a></li>`).join('')}</ul></div>
