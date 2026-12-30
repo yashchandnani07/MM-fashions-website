@@ -1,2 +1,4 @@
-build.mjs
 README.md
+dev.mjs
+.data
+.env*

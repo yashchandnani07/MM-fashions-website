@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin | MM Fashions</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/upload.css">
+</head>
+<body>
+<form id="login" hidden>
+  <h1>MM Fashions admin</h1>
+  <label for="password">Password</label>
+  <input id="password" type="password" autocomplete="current-password" required>
+  <button class="primary">Sign in</button>
+</form>
+<div id="app" hidden>
+  <header><h1>Manage catalogue</h1><a href="/" target="_blank">View site</a><button id="logout">Sign out</button></header>
+  <main>
+    <aside>
+      <ul id="cats"></ul>
+      <form id="add-cat"><h2>New category</h2>
+        <label for="new-name">Name</label><input id="new-name" maxlength="40" required>
+        <label for="new-line">Short description</label><input id="new-line" maxlength="160">
+        <button class="primary">Add category</button></form>
+    </aside>
+    <section id="detail"></section>
+  </main>
+</div>
+<p id="msg" role="status" aria-live="polite"></p>
+<script src="/upload.js"></script>
+</body>
+</html>

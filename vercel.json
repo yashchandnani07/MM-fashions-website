@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/page?p=index"
+    },
+    {
+      "source": "/upload",
+      "destination": "/upload.html"
+    },
+    {
+      "source": "/index.html",
+      "destination": "/api/page?p=index"
+    },
+    {
+      "source": "/:slug((?!upload\\.html)[a-z0-9-]+).html",
+      "destination": "/api/page?p=:slug"
+    }
+  ],
+  "regions": [
+    "bom1"
+  ]
+}

@@ -1,13 +1,19 @@
 # MM Fashions
 
-Static catalogue site: hero, category grid and a photo gallery per category.
+Catalogue site with an admin page for categories and products.
 
-## Changing photos
+## Admin
 
-1. Put `.jpg`, `.png` or `.webp` files in `images/<category>/`. The first file by name is the category cover.
-2. Run `node build.mjs` to regenerate the HTML pages.
-3. Commit and push to `main`. Vercel deploys it.
+Open `/upload` and sign in. Changes show on the site within a few seconds.
+The password is the `ADMIN_PASSWORD` environment variable in Vercel. Never commit it.
+Photos and the catalogue are stored in a private Vercel Blob store.
 
-The current photos are Unsplash samples. Edit page text in `build.mjs`, not in the generated HTML.
+The homepage hero and "looks" photos are part of the code (`images/`, `lib/render.js`) and are not edited from the admin page.
 
-The "looks" photos on the homepage are listed by path in `build.mjs`; update them if you rename files.
+## Local development
+
+    npm install
+    echo 'ADMIN_PASSWORD=choose-one' > .env.local
+    npm run dev
+
+Without Blob credentials, changes are saved in `.data/`. `data/seed.json` is the starting catalogue.

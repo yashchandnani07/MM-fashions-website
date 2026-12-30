@@ -85,6 +85,11 @@ textarea{resize:vertical}
 .wa{border:0;cursor:pointer;background:#0b7a45;color:#fff;min-height:52px;font-family:inherit;font-size:16px}
 small{margin-top:10px;font-size:13px;color:var(--soft);text-align:center}
 .reach{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:8px;font-size:15px}
+.gallery span{display:block;padding:10px 4px 4px;font:500 15px/1.35 Geist,system-ui,sans-serif;color:var(--ink);text-align:left}
+.gallery button{align-self:start;font:inherit}
+.gallery button::after{bottom:auto;aspect-ratio:4/5}
+.blank{display:grid;place-items:center;aspect-ratio:4/5;border-radius:9px;background:#edf4f7;color:var(--soft);font-size:14px}
+.none{padding:48px 0;text-align:center;color:var(--soft)}
 footer{padding:36px var(--gut) 30px;border-top:1px solid #ffffff38}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px}
 footer ul{display:flex;flex-wrap:wrap;gap:0 24px;padding:0;list-style:none}

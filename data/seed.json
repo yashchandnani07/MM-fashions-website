@@ -1,0 +1,360 @@
+{
+ "cats": [
+  {
+   "slug": "armcuffs",
+   "name": "Armcuffs",
+   "line": "Open cuffs, leaf spirals and stacked bands for the wrist and upper arm.",
+   "products": [
+    {
+     "id": "armcuffs-1",
+     "img": "/images/armcuffs/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-2",
+     "img": "/images/armcuffs/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-3",
+     "img": "/images/armcuffs/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-4",
+     "img": "/images/armcuffs/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-5",
+     "img": "/images/armcuffs/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-6",
+     "img": "/images/armcuffs/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-7",
+     "img": "/images/armcuffs/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "armcuffs-8",
+     "img": "/images/armcuffs/08.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "chains",
+   "name": "Chains",
+   "line": "Fine links, bold curbs and layered lengths.",
+   "products": [
+    {
+     "id": "chains-1",
+     "img": "/images/chains/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-2",
+     "img": "/images/chains/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-3",
+     "img": "/images/chains/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-4",
+     "img": "/images/chains/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-5",
+     "img": "/images/chains/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-6",
+     "img": "/images/chains/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-7",
+     "img": "/images/chains/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "chains-8",
+     "img": "/images/chains/08.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "earrings",
+   "name": "Earrings",
+   "line": "Hoops, drops, pearls and festive chandbalis.",
+   "products": [
+    {
+     "id": "earrings-1",
+     "img": "/images/earrings/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-2",
+     "img": "/images/earrings/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-3",
+     "img": "/images/earrings/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-4",
+     "img": "/images/earrings/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-5",
+     "img": "/images/earrings/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-6",
+     "img": "/images/earrings/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-7",
+     "img": "/images/earrings/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "earrings-8",
+     "img": "/images/earrings/08.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "earcuffs",
+   "name": "Earcuffs",
+   "line": "Slip-on shapes that follow the curve of the ear.",
+   "products": [
+    {
+     "id": "earcuffs-1",
+     "img": "/images/earcuffs/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "earcuffs-2",
+     "img": "/images/earcuffs/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "earcuffs-3",
+     "img": "/images/earcuffs/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "earcuffs-4",
+     "img": "/images/earcuffs/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "earcuffs-5",
+     "img": "/images/earcuffs/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "earcuffs-6",
+     "img": "/images/earcuffs/06.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "mangalsutra",
+   "name": "Mangalsutra",
+   "line": "Black beads and gold tones, from daily wear to festive.",
+   "products": [
+    {
+     "id": "mangalsutra-1",
+     "img": "/images/mangalsutra/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "mangalsutra-2",
+     "img": "/images/mangalsutra/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "mangalsutra-3",
+     "img": "/images/mangalsutra/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "mangalsutra-4",
+     "img": "/images/mangalsutra/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "mangalsutra-5",
+     "img": "/images/mangalsutra/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "mangalsutra-6",
+     "img": "/images/mangalsutra/06.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "kada",
+   "name": "Kada",
+   "line": "Slim everyday bangles and ornate statement kadas.",
+   "products": [
+    {
+     "id": "kada-1",
+     "img": "/images/kada/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-2",
+     "img": "/images/kada/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-3",
+     "img": "/images/kada/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-4",
+     "img": "/images/kada/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-5",
+     "img": "/images/kada/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-6",
+     "img": "/images/kada/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-7",
+     "img": "/images/kada/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "kada-8",
+     "img": "/images/kada/08.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "rings",
+   "name": "Rings",
+   "line": "Signets, stones and slender bands to stack.",
+   "products": [
+    {
+     "id": "rings-1",
+     "img": "/images/rings/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-2",
+     "img": "/images/rings/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-3",
+     "img": "/images/rings/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-4",
+     "img": "/images/rings/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-5",
+     "img": "/images/rings/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-6",
+     "img": "/images/rings/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-7",
+     "img": "/images/rings/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "rings-8",
+     "img": "/images/rings/08.jpg",
+     "name": ""
+    }
+   ]
+  },
+  {
+   "slug": "claw-clips",
+   "name": "Claw clips",
+   "line": "Tortoiseshell, metal and beaded clips for every updo.",
+   "products": [
+    {
+     "id": "claw-clips-1",
+     "img": "/images/claw-clips/01.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-2",
+     "img": "/images/claw-clips/02.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-3",
+     "img": "/images/claw-clips/03.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-4",
+     "img": "/images/claw-clips/04.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-5",
+     "img": "/images/claw-clips/05.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-6",
+     "img": "/images/claw-clips/06.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-7",
+     "img": "/images/claw-clips/07.jpg",
+     "name": ""
+    },
+    {
+     "id": "claw-clips-8",
+     "img": "/images/claw-clips/08.jpg",
+     "name": ""
+    }
+   ]
+  }
+ ]
+}

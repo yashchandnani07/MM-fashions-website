@@ -6,7 +6,8 @@ const show = i => {
   at = (i + thumbs.length) % thumbs.length;
   const t = thumbs[at].querySelector('img');
   big.src = t.src; big.alt = t.alt;
-  count.textContent = `${at + 1} / ${thumbs.length}`;
+  const name = thumbs[at].querySelector('span')?.textContent;
+  count.textContent = `${name ? name + '  ·  ' : ''}${at + 1} / ${thumbs.length}`;
 };
 thumbs.forEach((t, i) => t.addEventListener('click', () => { show(i); box.showModal(); }));
 box.querySelector('.x').onclick = () => box.close();
@@ -24,5 +25,5 @@ box.addEventListener('touchend', e => {
   if (Math.abs(d) > 50) show(at + (d < 0 ? 1 : -1));
 });
 // keep the current category tab in view on phones
-const tab = document.querySelector('.tabs [aria-current]');
+const tab = document.querySelector(".tabs [aria-current]");
 tab.parentElement.scrollLeft = tab.offsetLeft - (tab.parentElement.clientWidth - tab.offsetWidth) / 2;
